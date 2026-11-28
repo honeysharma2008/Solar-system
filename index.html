@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<!-- Home page. Every page links to the same stylesheet: css/style.css -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- This line makes the page fit phone screens (responsive design) -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Solar System</title>
+  <!-- Link to the ONE common CSS file -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== NAVIGATION BAR (same on every page) ===== -->
+  <nav class="navbar">
+    <a class="brand" href="index.html">Solar System</a>
+    <ul class="nav-links">
+      <li><a href="index.html" aria-current="page">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="sun.html">Sun</a></li>
+      <li class="dropdown">
+        <a href="index.html#planets">Planets</a>
+        <!-- Drop-down menu: appears when you hover over "Planets" -->
+        <ul class="dropdown-menu"><li><a href="mercury.html">Mercury</a></li><li><a href="venus.html">Venus</a></li><li><a href="earth.html">Earth</a></li><li><a href="mars.html">Mars</a></li><li><a href="jupiter.html">Jupiter</a></li><li><a href="saturn.html">Saturn</a></li><li><a href="uranus.html">Uranus</a></li><li><a href="neptune.html">Neptune</a></li></ul>
+      </li>
+      <li><a href="moon.html">Moon</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="facts.html">Interesting Facts</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+
+    <!-- ===== HERO: main heading, introduction and buttons ===== -->
+    <header class="hero container">
+      <h1 class="gradient-text">EXPLORE THE SOLAR SYSTEM</h1>
+      <p>
+        Welcome, space explorer! Our Solar System is a family of one star, eight planets,
+        hundreds of moons and countless asteroids and comets. Click the Sun or any planet
+        below to start your journey through space.
+      </p>
+      <div class="btn-row">
+        <a class="btn" href="#planets">Meet the Planets</a>
+        <a class="btn btn-outline" href="sun.html">Visit the Sun</a>
+        <a class="btn btn-outline" href="about.html">About This Site</a>
+      </div>
+    </header>
+
+    <!-- ===== LINE-UP: the Sun and all 8 planets. Every one is a link! ===== -->
+    <section class="container">
+      <div class="system">
+      <a class="orbit-item" href="sun.html"><div class="planet sun" role="img" aria-label="The Sun"></div><span>Sun</span></a>
+      <a class="orbit-item" href="mercury.html"><div class="planet mercury" role="img" aria-label="Mercury"></div><span>Mercury</span></a>
+      <a class="orbit-item" href="venus.html"><div class="planet venus" role="img" aria-label="Venus"></div><span>Venus</span></a>
+      <a class="orbit-item" href="earth.html"><div class="planet earth" role="img" aria-label="Earth"></div><span>Earth</span></a>
+      <a class="orbit-item" href="mars.html"><div class="planet mars" role="img" aria-label="Mars"></div><span>Mars</span></a>
+      <a class="orbit-item" href="jupiter.html"><div class="planet jupiter" role="img" aria-label="Jupiter"></div><span>Jupiter</span></a>
+      <a class="orbit-item" href="saturn.html"><div class="planet saturn" role="img" aria-label="Saturn"></div><span>Saturn</span></a>
+      <a class="orbit-item" href="uranus.html"><div class="planet uranus" role="img" aria-label="Uranus"></div><span>Uranus</span></a>
+      <a class="orbit-item" href="neptune.html"><div class="planet neptune" role="img" aria-label="Neptune"></div><span>Neptune</span></a>
+      </div>
+      <p class="note">Click any world to visit its page. Sizes and distances are not to scale.</p>
+    </section>
+
+    <!-- ===== PLANET CARDS ===== -->
+    <section class="container" id="planets">
+      <h2 class="gradient-text">The Eight Planets</h2>
+      <div class="card-grid">
+      <!-- Planet card: Mercury -->
+      <a class="planet-card" href="mercury.html">
+        <div class="planet mercury" role="img" aria-label="Mercury"></div>
+        <h3>Mercury</h3>
+        <p>Smallest planet, closest to the Sun.</p>
+        <span class="card-link">Explore</span>
+      </a>
+      <!-- Planet card: Venus -->
+      <a class="planet-card" href="venus.html">
+        <div class="planet venus" role="img" aria-label="Venus"></div>
+        <h3>Venus</h3>
+        <p>Thick clouds and crushing heat.</p>
+        <span class="card-link">Explore</span>
+      </a>
+      <!-- Planet card: Earth -->
+      <a class="planet-card" href="earth.html">
+        <div class="planet earth" role="img" aria-label="Earth"></div>
+        <h3>Earth</h3>
+        <p>The only world known to have life.</p>
+        <span class="card-link">Explore</span>
+      </a>
+      <!-- Planet card: Mars -->
+      <a class="planet-card" href="mars.html">
+        <div class="planet mars" role="img" aria-label="Mars"></div>
+        <h3>Mars</h3>
+        <p>A cold, dusty desert world.</p>
+        <span class="card-link">Explore</span>
+      </a>
+      <!-- Planet card: Jupiter -->
+      <a class="planet-card" href="jupiter.html">
+        <div class="planet jupiter" role="img" aria-label="Jupiter"></div>
+        <h3>Jupiter</h3>
+        <p>The largest planet, with a giant storm.</p>
+        <span class="card-link">Explore</span>
+      </a>
+      <!-- Planet card: Saturn -->
+      <a class="planet-card" href="saturn.html">
+        <div class="planet saturn" role="img" aria-label="Saturn"></div>
+        <h3>Saturn</h3>
+        <p>Famous for its bright, icy rings.</p>
+        <span class="card-link">Explore</span>
+      </a>
+      <!-- Planet card: Uranus -->
+      <a class="planet-card" href="uranus.html">
+        <div class="planet uranus" role="img" aria-label="Uranus"></div>
+        <h3>Uranus</h3>
+        <p>A pale blue planet that rolls on its side.</p>
+        <span class="card-link">Explore</span>
+      </a>
+      <!-- Planet card: Neptune -->
+      <a class="planet-card" href="neptune.html">
+        <div class="planet neptune" role="img" aria-label="Neptune"></div>
+        <h3>Neptune</h3>
+        <p>Dark, cold and the farthest planet.</p>
+        <span class="card-link">Explore</span>
+      </a>
+      </div>
+    </section>
+
+    <!-- ===== CALL TO ACTION ===== -->
+    <section class="container">
+      <div class="cta-box">
+        <h2>Want to discover more?</h2>
+        <p>Visit our Moon, browse the gallery, or read some amazing space facts.</p>
+        <div class="btn-row">
+          <a class="btn" href="moon.html">The Moon</a>
+          <a class="btn" href="gallery.html">Gallery</a>
+          <a class="btn" href="facts.html">Interesting Facts</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER: quick links to every planet ===== -->
+  <footer>
+    <ul class="footer-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="sun.html">Sun</a></li>
+      <li><a href="mercury.html">Mercury</a></li><li><a href="venus.html">Venus</a></li><li><a href="earth.html">Earth</a></li><li><a href="mars.html">Mars</a></li><li><a href="jupiter.html">Jupiter</a></li><li><a href="saturn.html">Saturn</a></li><li><a href="uranus.html">Uranus</a></li><li><a href="neptune.html">Neptune</a></li>
+      <li><a href="moon.html">Moon</a></li>
+    </ul>
+    <p>Made with HTML &amp; CSS only. A beginner space project.</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<!-- Mars page. Every page links to the same stylesheet: css/style.css -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- This line makes the page fit phone screens (responsive design) -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mars | Solar System</title>
+  <!-- Link to the ONE common CSS file -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== NAVIGATION BAR (same on every page) ===== -->
+  <nav class="navbar">
+    <a class="brand" href="index.html">Solar System</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="sun.html">Sun</a></li>
+      <li class="dropdown">
+        <a href="index.html#planets" aria-current="page">Planets</a>
+        <!-- Drop-down menu: appears when you hover over "Planets" -->
+        <ul class="dropdown-menu"><li><a href="mercury.html">Mercury</a></li><li><a href="venus.html">Venus</a></li><li><a href="earth.html">Earth</a></li><li><a href="mars.html">Mars</a></li><li><a href="jupiter.html">Jupiter</a></li><li><a href="saturn.html">Saturn</a></li><li><a href="uranus.html">Uranus</a></li><li><a href="neptune.html">Neptune</a></li></ul>
+      </li>
+      <li><a href="moon.html">Moon</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="facts.html">Interesting Facts</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+
+    <!-- ===== TOP: large Mars image + title ===== -->
+    <section class="planet-hero">
+      <!-- The big picture is drawn with CSS (see .mars in css/style.css) -->
+      <div class="planet planet-large mars" role="img" aria-label="Mars"></div>
+      <div>
+        <h1 class="gradient-text">Mars</h1>
+        <p class="tagline">The red planet</p>
+        <p>A cold, dusty desert world.</p>
+        <div class="btn-row">
+          <a class="btn" href="jupiter.html">Next: Jupiter</a>
+          <a class="btn btn-outline" href="index.html#planets">All Planets</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== KEY NUMBERS ===== -->
+    <section>
+      <h2>Key Numbers</h2>
+      <div class="stats">
+        <div class="stat"><h3>Size (diameter)</h3><p>6,779 km</p></div>
+        <div class="stat"><h3>Temperature</h3><p>Average -63 °C (-153 to 20 °C)</p></div>
+        <div class="stat"><h3>Distance from the Sun</h3><p>227.9 million km (1.52 AU)</p></div>
+        <div class="stat"><h3>Length of a year</h3><p>687 Earth days</p></div>
+        <div class="stat"><h3>Length of a day</h3><p>24 h 37 min</p></div>
+        <div class="stat"><h3>Moons</h3><p>2 (Phobos and Deimos)</p></div>
+      </div>
+    </section>
+
+    <!-- ===== DESCRIPTION ===== -->
+    <section>
+      <h2>About Mars</h2>
+      <div class="panel">
+        <p>Mars is a cold desert world covered with red iron-rich dust, which gives it its rusty colour. It has volcanoes, canyons, polar ice caps and signs that water once flowed across its surface.</p>
+        <p>Robots called rovers are exploring Mars right now, searching for clues about whether tiny life ever existed there.</p>
+      </div>
+    </section>
+
+    <!-- ===== INTERESTING FACTS ===== -->
+    <section>
+      <h2>Interesting Facts</h2>
+      <div class="panel">
+        <ul class="fact-list">
+          <li>Olympus Mons on Mars is the tallest volcano in the Solar System.</li>
+          <li>Valles Marineris is a canyon system longer than the whole of Australia.</li>
+          <li>Mars has two small, potato-shaped moons.</li>
+          <li>The thin air is mostly carbon dioxide.</li>
+          <li>Sunsets on Mars look blue.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== PREVIOUS / NEXT BUTTONS ===== -->
+    <section>
+      <div class="pager">
+        <a class="btn btn-outline" href="earth.html">Previous: Earth</a>
+        <a class="btn" href="jupiter.html">Next: Jupiter</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER: quick links to every planet ===== -->
+  <footer>
+    <ul class="footer-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="sun.html">Sun</a></li>
+      <li><a href="mercury.html">Mercury</a></li><li><a href="venus.html">Venus</a></li><li><a href="earth.html">Earth</a></li><li><a href="mars.html">Mars</a></li><li><a href="jupiter.html">Jupiter</a></li><li><a href="saturn.html">Saturn</a></li><li><a href="uranus.html">Uranus</a></li><li><a href="neptune.html">Neptune</a></li>
+      <li><a href="moon.html">Moon</a></li>
+    </ul>
+    <p>Made with HTML &amp; CSS only. A beginner space project.</p>
+  </footer>
+
+</body>
+</html>

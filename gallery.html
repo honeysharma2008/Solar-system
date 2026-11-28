@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<!-- Gallery page. Every page links to the same stylesheet: css/style.css -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- This line makes the page fit phone screens (responsive design) -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | Solar System</title>
+  <!-- Link to the ONE common CSS file -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== NAVIGATION BAR (same on every page) ===== -->
+  <nav class="navbar">
+    <a class="brand" href="index.html">Solar System</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="sun.html">Sun</a></li>
+      <li class="dropdown">
+        <a href="index.html#planets">Planets</a>
+        <!-- Drop-down menu: appears when you hover over "Planets" -->
+        <ul class="dropdown-menu"><li><a href="mercury.html">Mercury</a></li><li><a href="venus.html">Venus</a></li><li><a href="earth.html">Earth</a></li><li><a href="mars.html">Mars</a></li><li><a href="jupiter.html">Jupiter</a></li><li><a href="saturn.html">Saturn</a></li><li><a href="uranus.html">Uranus</a></li><li><a href="neptune.html">Neptune</a></li></ul>
+      </li>
+      <li><a href="moon.html">Moon</a></li>
+      <li><a href="gallery.html" aria-current="page">Gallery</a></li>
+      <li><a href="facts.html">Interesting Facts</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+
+    <header class="page-title">
+      <h1 class="gradient-text">Gallery</h1>
+      <p>Every world in one place. Click a picture to learn more.</p>
+    </header>
+
+    <!-- ===== GALLERY GRID: each tile is a link to a page ===== -->
+    <section>
+      <div class="gallery-grid">
+      <a class="gallery-tile" href="sun.html"><div class="planet sun" role="img" aria-label="The Sun"></div><strong>The Sun</strong></a>
+      <a class="gallery-tile" href="mercury.html"><div class="planet mercury" role="img" aria-label="Mercury"></div><strong>Mercury</strong></a>
+      <a class="gallery-tile" href="venus.html"><div class="planet venus" role="img" aria-label="Venus"></div><strong>Venus</strong></a>
+      <a class="gallery-tile" href="earth.html"><div class="planet earth" role="img" aria-label="Earth"></div><strong>Earth</strong></a>
+      <a class="gallery-tile" href="mars.html"><div class="planet mars" role="img" aria-label="Mars"></div><strong>Mars</strong></a>
+      <a class="gallery-tile" href="jupiter.html"><div class="planet jupiter" role="img" aria-label="Jupiter"></div><strong>Jupiter</strong></a>
+      <a class="gallery-tile" href="saturn.html"><div class="planet saturn" role="img" aria-label="Saturn"></div><strong>Saturn</strong></a>
+      <a class="gallery-tile" href="uranus.html"><div class="planet uranus" role="img" aria-label="Uranus"></div><strong>Uranus</strong></a>
+      <a class="gallery-tile" href="neptune.html"><div class="planet neptune" role="img" aria-label="Neptune"></div><strong>Neptune</strong></a>
+      <a class="gallery-tile" href="moon.html"><div class="planet moon" role="img" aria-label="The Moon"></div><strong>The Moon</strong></a>
+      </div>
+    </section>
+
+    <section>
+      <div class="btn-row" style="justify-content:center">
+        <a class="btn" href="index.html">Back to Home</a>
+        <a class="btn btn-outline" href="facts.html">Interesting Facts</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER: quick links to every planet ===== -->
+  <footer>
+    <ul class="footer-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="sun.html">Sun</a></li>
+      <li><a href="mercury.html">Mercury</a></li><li><a href="venus.html">Venus</a></li><li><a href="earth.html">Earth</a></li><li><a href="mars.html">Mars</a></li><li><a href="jupiter.html">Jupiter</a></li><li><a href="saturn.html">Saturn</a></li><li><a href="uranus.html">Uranus</a></li><li><a href="neptune.html">Neptune</a></li>
+      <li><a href="moon.html">Moon</a></li>
+    </ul>
+    <p>Made with HTML &amp; CSS only. A beginner space project.</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<!-- Saturn page. Every page links to the same stylesheet: css/style.css -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- This line makes the page fit phone screens (responsive design) -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saturn | Solar System</title>
+  <!-- Link to the ONE common CSS file -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== NAVIGATION BAR (same on every page) ===== -->
+  <nav class="navbar">
+    <a class="brand" href="index.html">Solar System</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="sun.html">Sun</a></li>
+      <li class="dropdown">
+        <a href="index.html#planets" aria-current="page">Planets</a>
+        <!-- Drop-down menu: appears when you hover over "Planets" -->
+        <ul class="dropdown-menu"><li><a href="mercury.html">Mercury</a></li><li><a href="venus.html">Venus</a></li><li><a href="earth.html">Earth</a></li><li><a href="mars.html">Mars</a></li><li><a href="jupiter.html">Jupiter</a></li><li><a href="saturn.html">Saturn</a></li><li><a href="uranus.html">Uranus</a></li><li><a href="neptune.html">Neptune</a></li></ul>
+      </li>
+      <li><a href="moon.html">Moon</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="facts.html">Interesting Facts</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+
+    <!-- ===== TOP: large Saturn image + title ===== -->
+    <section class="planet-hero">
+      <!-- The big picture is drawn with CSS (see .saturn in css/style.css) -->
+      <div class="planet planet-large saturn" role="img" aria-label="Saturn"></div>
+      <div>
+        <h1 class="gradient-text">Saturn</h1>
+        <p class="tagline">The ringed beauty</p>
+        <p>Famous for its bright, icy rings.</p>
+        <div class="btn-row">
+          <a class="btn" href="uranus.html">Next: Uranus</a>
+          <a class="btn btn-outline" href="index.html#planets">All Planets</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== KEY NUMBERS ===== -->
+    <section>
+      <h2>Key Numbers</h2>
+      <div class="stats">
+        <div class="stat"><h3>Size (diameter)</h3><p>116,460 km</p></div>
+        <div class="stat"><h3>Temperature</h3><p>About -140 °C</p></div>
+        <div class="stat"><h3>Distance from the Sun</h3><p>1.43 billion km (9.58 AU)</p></div>
+        <div class="stat"><h3>Length of a year</h3><p>29.4 Earth years</p></div>
+        <div class="stat"><h3>Length of a day</h3><p>10 h 33 min</p></div>
+        <div class="stat"><h3>Moons</h3><p>140+ known moons</p></div>
+      </div>
+    </section>
+
+    <!-- ===== DESCRIPTION ===== -->
+    <section>
+      <h2>About Saturn</h2>
+      <div class="panel">
+        <p>Saturn is the second-largest planet and is best known for its spectacular rings. The rings are made of billions of pieces of ice and rock, from tiny grains to boulders as big as houses.</p>
+        <p>Like Jupiter, Saturn is a gas giant made mostly of hydrogen and helium. It is so light for its size that it would float if you could find a bathtub big enough.</p>
+      </div>
+    </section>
+
+    <!-- ===== INTERESTING FACTS ===== -->
+    <section>
+      <h2>Interesting Facts</h2>
+      <div class="panel">
+        <ul class="fact-list">
+          <li>Saturn is less dense than water.</li>
+          <li>Its rings are wide but very thin, in places only about 10 metres thick.</li>
+          <li>Saturn's moon Titan has thick air and lakes of liquid methane.</li>
+          <li>Winds on Saturn can reach 1,800 km/h.</li>
+          <li>Galileo was the first person to see the rings, in 1610.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== PREVIOUS / NEXT BUTTONS ===== -->
+    <section>
+      <div class="pager">
+        <a class="btn btn-outline" href="jupiter.html">Previous: Jupiter</a>
+        <a class="btn" href="uranus.html">Next: Uranus</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER: quick links to every planet ===== -->
+  <footer>
+    <ul class="footer-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="sun.html">Sun</a></li>
+      <li><a href="mercury.html">Mercury</a></li><li><a href="venus.html">Venus</a></li><li><a href="earth.html">Earth</a></li><li><a href="mars.html">Mars</a></li><li><a href="jupiter.html">Jupiter</a></li><li><a href="saturn.html">Saturn</a></li><li><a href="uranus.html">Uranus</a></li><li><a href="neptune.html">Neptune</a></li>
+      <li><a href="moon.html">Moon</a></li>
+    </ul>
+    <p>Made with HTML &amp; CSS only. A beginner space project.</p>
+  </footer>
+
+</body>
+</html>

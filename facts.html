@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<!-- Interesting Facts page. Every page links to the same stylesheet: css/style.css -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- This line makes the page fit phone screens (responsive design) -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interesting Facts | Solar System</title>
+  <!-- Link to the ONE common CSS file -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== NAVIGATION BAR (same on every page) ===== -->
+  <nav class="navbar">
+    <a class="brand" href="index.html">Solar System</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="sun.html">Sun</a></li>
+      <li class="dropdown">
+        <a href="index.html#planets">Planets</a>
+        <!-- Drop-down menu: appears when you hover over "Planets" -->
+        <ul class="dropdown-menu"><li><a href="mercury.html">Mercury</a></li><li><a href="venus.html">Venus</a></li><li><a href="earth.html">Earth</a></li><li><a href="mars.html">Mars</a></li><li><a href="jupiter.html">Jupiter</a></li><li><a href="saturn.html">Saturn</a></li><li><a href="uranus.html">Uranus</a></li><li><a href="neptune.html">Neptune</a></li></ul>
+      </li>
+      <li><a href="moon.html">Moon</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="facts.html" aria-current="page">Interesting Facts</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+
+    <header class="page-title">
+      <h1 class="gradient-text">Interesting Facts</h1>
+      <p>Twelve amazing things about our Solar System.</p>
+    </header>
+
+    <!-- ===== FACT CARDS ===== -->
+    <section>
+      <div class="info-grid">
+        <div class="info-card"><h3>Light is slow in space</h3><p>Sunlight takes 8 minutes to reach Earth, but over 4 hours to reach Neptune.</p></div>
+        <div class="info-card"><h3>Space is silent</h3><p>Sound needs air to travel, and space is almost empty, so no one can hear you scream.</p></div>
+        <div class="info-card"><h3>A day can be longer than a year</h3><p>On Venus, one spin on its axis takes longer than one trip around the Sun.</p></div>
+        <div class="info-card"><h3>Diamond rain</h3><p>Scientists think it may rain diamonds deep inside Uranus and Neptune.</p></div>
+        <div class="info-card"><h3>The Sun is not on fire</h3><p>It shines because of nuclear fusion, not burning like a campfire.</p></div>
+        <div class="info-card"><h3>Jupiter is a shield</h3><p>Its strong gravity pulls in or flings away many comets that might head for Earth.</p></div>
+        <div class="info-card"><h3>Saturn could float</h3><p>It is less dense than water, so a giant bathtub would hold it up.</p></div>
+        <div class="info-card"><h3>Mars has giant dust storms</h3><p>Some storms cover the entire planet and last for weeks.</p></div>
+        <div class="info-card"><h3>Only one planet has plate tectonics</h3><p>Earth's crust is broken into moving plates that build mountains and cause earthquakes.</p></div>
+        <div class="info-card"><h3>The Moon has moonquakes</h3><p>Tiny shakes happen on the Moon, caused by Earth's gravity and temperature changes.</p></div>
+        <div class="info-card"><h3>Pluto is a dwarf planet</h3><p>It was called a planet until 2006, when astronomers created the dwarf planet group.</p></div>
+        <div class="info-card"><h3>Everything orbits</h3><p>The whole Solar System travels around the centre of our galaxy, the Milky Way.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="cta-box">
+        <h2>Want facts about one world?</h2>
+        <p>Every planet page has its own list of facts.</p>
+        <div class="btn-row">
+          <a class="btn" href="earth.html">Visit Earth</a>
+          <a class="btn" href="jupiter.html">Visit Jupiter</a>
+          <a class="btn" href="saturn.html">Visit Saturn</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER: quick links to every planet ===== -->
+  <footer>
+    <ul class="footer-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="sun.html">Sun</a></li>
+      <li><a href="mercury.html">Mercury</a></li><li><a href="venus.html">Venus</a></li><li><a href="earth.html">Earth</a></li><li><a href="mars.html">Mars</a></li><li><a href="jupiter.html">Jupiter</a></li><li><a href="saturn.html">Saturn</a></li><li><a href="uranus.html">Uranus</a></li><li><a href="neptune.html">Neptune</a></li>
+      <li><a href="moon.html">Moon</a></li>
+    </ul>
+    <p>Made with HTML &amp; CSS only. A beginner space project.</p>
+  </footer>
+
+</body>
+</html>

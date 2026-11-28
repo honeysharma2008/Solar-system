@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<!-- Uranus page. Every page links to the same stylesheet: css/style.css -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- This line makes the page fit phone screens (responsive design) -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Uranus | Solar System</title>
+  <!-- Link to the ONE common CSS file -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== NAVIGATION BAR (same on every page) ===== -->
+  <nav class="navbar">
+    <a class="brand" href="index.html">Solar System</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="sun.html">Sun</a></li>
+      <li class="dropdown">
+        <a href="index.html#planets" aria-current="page">Planets</a>
+        <!-- Drop-down menu: appears when you hover over "Planets" -->
+        <ul class="dropdown-menu"><li><a href="mercury.html">Mercury</a></li><li><a href="venus.html">Venus</a></li><li><a href="earth.html">Earth</a></li><li><a href="mars.html">Mars</a></li><li><a href="jupiter.html">Jupiter</a></li><li><a href="saturn.html">Saturn</a></li><li><a href="uranus.html">Uranus</a></li><li><a href="neptune.html">Neptune</a></li></ul>
+      </li>
+      <li><a href="moon.html">Moon</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="facts.html">Interesting Facts</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+
+    <!-- ===== TOP: large Uranus image + title ===== -->
+    <section class="planet-hero">
+      <!-- The big picture is drawn with CSS (see .uranus in css/style.css) -->
+      <div class="planet planet-large uranus" role="img" aria-label="Uranus"></div>
+      <div>
+        <h1 class="gradient-text">Uranus</h1>
+        <p class="tagline">The sideways ice giant</p>
+        <p>A pale blue planet that rolls on its side.</p>
+        <div class="btn-row">
+          <a class="btn" href="neptune.html">Next: Neptune</a>
+          <a class="btn btn-outline" href="index.html#planets">All Planets</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== KEY NUMBERS ===== -->
+    <section>
+      <h2>Key Numbers</h2>
+      <div class="stats">
+        <div class="stat"><h3>Size (diameter)</h3><p>50,724 km</p></div>
+        <div class="stat"><h3>Temperature</h3><p>About -195 °C</p></div>
+        <div class="stat"><h3>Distance from the Sun</h3><p>2.87 billion km (19.2 AU)</p></div>
+        <div class="stat"><h3>Length of a year</h3><p>84 Earth years</p></div>
+        <div class="stat"><h3>Length of a day</h3><p>17 h 14 min</p></div>
+        <div class="stat"><h3>Moons</h3><p>28 known moons</p></div>
+      </div>
+    </section>
+
+    <!-- ===== DESCRIPTION ===== -->
+    <section>
+      <h2>About Uranus</h2>
+      <div class="panel">
+        <p>Uranus is an ice giant with a pale blue-green colour caused by methane gas in its atmosphere. It is made of water, ammonia and methane ices around a small rocky core.</p>
+        <p>Uranus is tilted so far that it spins on its side, like a ball rolling around the Sun. This gives it extreme seasons that each last about 21 years.</p>
+      </div>
+    </section>
+
+    <!-- ===== INTERESTING FACTS ===== -->
+    <section>
+      <h2>Interesting Facts</h2>
+      <div class="panel">
+        <ul class="fact-list">
+          <li>Uranus was the first planet discovered with a telescope, in 1781.</li>
+          <li>It is tilted by about 98 degrees.</li>
+          <li>Its moons are named after characters from Shakespeare and Alexander Pope.</li>
+          <li>Uranus has 13 known faint rings.</li>
+          <li>Only one spacecraft, Voyager 2, has ever visited it.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== PREVIOUS / NEXT BUTTONS ===== -->
+    <section>
+      <div class="pager">
+        <a class="btn btn-outline" href="saturn.html">Previous: Saturn</a>
+        <a class="btn" href="neptune.html">Next: Neptune</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER: quick links to every planet ===== -->
+  <footer>
+    <ul class="footer-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="sun.html">Sun</a></li>
+      <li><a href="mercury.html">Mercury</a></li><li><a href="venus.html">Venus</a></li><li><a href="earth.html">Earth</a></li><li><a href="mars.html">Mars</a></li><li><a href="jupiter.html">Jupiter</a></li><li><a href="saturn.html">Saturn</a></li><li><a href="uranus.html">Uranus</a></li><li><a href="neptune.html">Neptune</a></li>
+      <li><a href="moon.html">Moon</a></li>
+    </ul>
+    <p>Made with HTML &amp; CSS only. A beginner space project.</p>
+  </footer>
+
+</body>
+</html>

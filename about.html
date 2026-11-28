@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<!-- About page. Every page links to the same stylesheet: css/style.css -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- This line makes the page fit phone screens (responsive design) -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | Solar System</title>
+  <!-- Link to the ONE common CSS file -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== NAVIGATION BAR (same on every page) ===== -->
+  <nav class="navbar">
+    <a class="brand" href="index.html">Solar System</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html" aria-current="page">About</a></li>
+      <li><a href="sun.html">Sun</a></li>
+      <li class="dropdown">
+        <a href="index.html#planets">Planets</a>
+        <!-- Drop-down menu: appears when you hover over "Planets" -->
+        <ul class="dropdown-menu"><li><a href="mercury.html">Mercury</a></li><li><a href="venus.html">Venus</a></li><li><a href="earth.html">Earth</a></li><li><a href="mars.html">Mars</a></li><li><a href="jupiter.html">Jupiter</a></li><li><a href="saturn.html">Saturn</a></li><li><a href="uranus.html">Uranus</a></li><li><a href="neptune.html">Neptune</a></li></ul>
+      </li>
+      <li><a href="moon.html">Moon</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="facts.html">Interesting Facts</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+
+    <header class="page-title">
+      <h1 class="gradient-text">About the Solar System</h1>
+      <p>A quick guide to our cosmic neighbourhood and how to use this website.</p>
+    </header>
+
+    <!-- ===== WHAT IS THE SOLAR SYSTEM? ===== -->
+    <section>
+      <div class="panel">
+        <h2>What is the Solar System?</h2>
+        <p>
+          The Solar System is made up of the Sun and everything that travels around it: eight planets,
+          their moons, dwarf planets, asteroids and comets. It formed about 4.6 billion years ago from a
+          giant cloud of gas and dust. Most of that material fell together to make the Sun, and the rest
+          clumped into planets.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== THE THREE GROUPS OF PLANETS ===== -->
+    <section>
+      <h2>Three Kinds of Planets</h2>
+      <div class="info-grid">
+        <div class="info-card">
+          <h3>Rocky planets</h3>
+          <p>Mercury, Venus, Earth and Mars are small and solid, with surfaces you could stand on.</p>
+        </div>
+        <div class="info-card">
+          <h3>Gas giants</h3>
+          <p>Jupiter and Saturn are huge balls of hydrogen and helium with no solid surface.</p>
+        </div>
+        <div class="info-card">
+          <h3>Ice giants</h3>
+          <p>Uranus and Neptune are made of icy water, ammonia and methane, and are very cold.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== COMPARISON TABLE ===== -->
+    <section>
+      <h2>Planets at a Glance</h2>
+      <div class="table-wrap">
+        <table>
+          <tr><th>Planet</th><th>Diameter</th><th>Distance from Sun</th><th>Year length</th></tr>
+          <tr><td><a href="mercury.html">Mercury</a></td><td>4,879 km</td><td>57.9 million km (0.39 AU)</td><td>88 Earth days</td></tr>
+          <tr><td><a href="venus.html">Venus</a></td><td>12,104 km</td><td>108.2 million km (0.72 AU)</td><td>225 Earth days</td></tr>
+          <tr><td><a href="earth.html">Earth</a></td><td>12,742 km</td><td>149.6 million km (1 AU)</td><td>365.25 days</td></tr>
+          <tr><td><a href="mars.html">Mars</a></td><td>6,779 km</td><td>227.9 million km (1.52 AU)</td><td>687 Earth days</td></tr>
+          <tr><td><a href="jupiter.html">Jupiter</a></td><td>139,820 km</td><td>778.5 million km (5.2 AU)</td><td>11.9 Earth years</td></tr>
+          <tr><td><a href="saturn.html">Saturn</a></td><td>116,460 km</td><td>1.43 billion km (9.58 AU)</td><td>29.4 Earth years</td></tr>
+          <tr><td><a href="uranus.html">Uranus</a></td><td>50,724 km</td><td>2.87 billion km (19.2 AU)</td><td>84 Earth years</td></tr>
+          <tr><td><a href="neptune.html">Neptune</a></td><td>49,244 km</td><td>4.5 billion km (30.1 AU)</td><td>165 Earth years</td></tr>
+        </table>
+      </div>
+    </section>
+
+    <!-- ===== HOW TO USE THE SITE ===== -->
+    <section>
+      <div class="cta-box">
+        <h2>Ready to explore?</h2>
+        <p>Use the menu at the top, or jump straight in.</p>
+        <div class="btn-row">
+          <a class="btn" href="index.html">Go to Home</a>
+          <a class="btn" href="sun.html">Start with the Sun</a>
+          <a class="btn" href="contact.html">Contact Us</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER: quick links to every planet ===== -->
+  <footer>
+    <ul class="footer-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="sun.html">Sun</a></li>
+      <li><a href="mercury.html">Mercury</a></li><li><a href="venus.html">Venus</a></li><li><a href="earth.html">Earth</a></li><li><a href="mars.html">Mars</a></li><li><a href="jupiter.html">Jupiter</a></li><li><a href="saturn.html">Saturn</a></li><li><a href="uranus.html">Uranus</a></li><li><a href="neptune.html">Neptune</a></li>
+      <li><a href="moon.html">Moon</a></li>
+    </ul>
+    <p>Made with HTML &amp; CSS only. A beginner space project.</p>
+  </footer>
+
+</body>
+</html>

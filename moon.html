@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<!-- Moon page. Every page links to the same stylesheet: css/style.css -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- This line makes the page fit phone screens (responsive design) -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Moon | Solar System</title>
+  <!-- Link to the ONE common CSS file -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== NAVIGATION BAR (same on every page) ===== -->
+  <nav class="navbar">
+    <a class="brand" href="index.html">Solar System</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="sun.html">Sun</a></li>
+      <li class="dropdown">
+        <a href="index.html#planets">Planets</a>
+        <!-- Drop-down menu: appears when you hover over "Planets" -->
+        <ul class="dropdown-menu"><li><a href="mercury.html">Mercury</a></li><li><a href="venus.html">Venus</a></li><li><a href="earth.html">Earth</a></li><li><a href="mars.html">Mars</a></li><li><a href="jupiter.html">Jupiter</a></li><li><a href="saturn.html">Saturn</a></li><li><a href="uranus.html">Uranus</a></li><li><a href="neptune.html">Neptune</a></li></ul>
+      </li>
+      <li><a href="moon.html" aria-current="page">Moon</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="facts.html">Interesting Facts</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+
+    <!-- ===== TOP: large The Moon image + title ===== -->
+    <section class="planet-hero">
+      <!-- The big picture is drawn with CSS (see .moon in css/style.css) -->
+      <div class="planet planet-large moon" role="img" aria-label="The Moon"></div>
+      <div>
+        <h1 class="gradient-text">The Moon</h1>
+        <p class="tagline">Earth's faithful companion</p>
+        <p>Earth's only natural satellite.</p>
+        <div class="btn-row">
+          <a class="btn" href="gallery.html">Next: Gallery</a>
+          <a class="btn btn-outline" href="index.html#planets">All Planets</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== KEY NUMBERS ===== -->
+    <section>
+      <h2>Key Numbers</h2>
+      <div class="stats">
+        <div class="stat"><h3>Size (diameter)</h3><p>3,474 km</p></div>
+        <div class="stat"><h3>Temperature</h3><p>-173 °C (night) to 127 °C (day)</p></div>
+        <div class="stat"><h3>Distance from Earth</h3><p>384,400 km from Earth</p></div>
+        <div class="stat"><h3>Orbit</h3><p>27.3 days to orbit Earth</p></div>
+        <div class="stat"><h3>Length of a day</h3><p>27.3 Earth days</p></div>
+        <div class="stat"><h3>Moons</h3><p>Earth's 1 moon</p></div>
+      </div>
+    </section>
+
+    <!-- ===== DESCRIPTION ===== -->
+    <section>
+      <h2>About The Moon</h2>
+      <div class="panel">
+        <p>The Moon is Earth's only natural satellite and the brightest object in our night sky. Its surface is covered with craters, dusty plains and mountains, and it has almost no air.</p>
+        <p>The Moon's gravity pulls on Earth's oceans and causes the tides. Twelve astronauts have walked on its surface, the first being Neil Armstrong in 1969.</p>
+      </div>
+    </section>
+
+    <!-- ===== INTERESTING FACTS ===== -->
+    <section>
+      <h2>Interesting Facts</h2>
+      <div class="panel">
+        <ul class="fact-list">
+          <li>The Moon is moving away from Earth by about 3.8 cm every year.</li>
+          <li>We always see the same side of the Moon from Earth.</li>
+          <li>A footprint left on the Moon can last for millions of years.</li>
+          <li>The Moon is about one quarter the width of Earth.</li>
+          <li>The dark patches you can see are ancient lava plains called maria.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== PREVIOUS / NEXT BUTTONS ===== -->
+    <section>
+      <div class="pager">
+        <a class="btn btn-outline" href="neptune.html">Previous: Neptune</a>
+        <a class="btn" href="gallery.html">Next: Gallery</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER: quick links to every planet ===== -->
+  <footer>
+    <ul class="footer-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="sun.html">Sun</a></li>
+      <li><a href="mercury.html">Mercury</a></li><li><a href="venus.html">Venus</a></li><li><a href="earth.html">Earth</a></li><li><a href="mars.html">Mars</a></li><li><a href="jupiter.html">Jupiter</a></li><li><a href="saturn.html">Saturn</a></li><li><a href="uranus.html">Uranus</a></li><li><a href="neptune.html">Neptune</a></li>
+      <li><a href="moon.html">Moon</a></li>
+    </ul>
+    <p>Made with HTML &amp; CSS only. A beginner space project.</p>
+  </footer>
+
+</body>
+</html>

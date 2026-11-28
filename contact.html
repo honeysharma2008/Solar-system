@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<!-- Contact page. Every page links to the same stylesheet: css/style.css -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- This line makes the page fit phone screens (responsive design) -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Solar System</title>
+  <!-- Link to the ONE common CSS file -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== NAVIGATION BAR (same on every page) ===== -->
+  <nav class="navbar">
+    <a class="brand" href="index.html">Solar System</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="sun.html">Sun</a></li>
+      <li class="dropdown">
+        <a href="index.html#planets">Planets</a>
+        <!-- Drop-down menu: appears when you hover over "Planets" -->
+        <ul class="dropdown-menu"><li><a href="mercury.html">Mercury</a></li><li><a href="venus.html">Venus</a></li><li><a href="earth.html">Earth</a></li><li><a href="mars.html">Mars</a></li><li><a href="jupiter.html">Jupiter</a></li><li><a href="saturn.html">Saturn</a></li><li><a href="uranus.html">Uranus</a></li><li><a href="neptune.html">Neptune</a></li></ul>
+      </li>
+      <li><a href="moon.html">Moon</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="facts.html">Interesting Facts</a></li>
+      <li><a href="contact.html" aria-current="page">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+
+    <header class="page-title">
+      <h1 class="gradient-text">Contact</h1>
+      <p>Have a question about space or this website? Send us a message.</p>
+    </header>
+
+    <section class="contact-layout">
+
+      <!-- ===== CONTACT FORM =====
+           The form opens the visitor's email program (mailto). No JavaScript or
+           server is needed. Replace hello@example.com with your own email address. -->
+      <div class="panel">
+        <form action="mailto:hello@example.com" method="post" enctype="text/plain">
+          <label for="name">Your name</label>
+          <input type="text" id="name" name="name" placeholder="Luna Explorer" required>
+
+          <label for="email">Your email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+          <label for="topic">Topic</label>
+          <select id="topic" name="topic">
+            <option>A question about a planet</option>
+            <option>Feedback about the website</option>
+            <option>Something else</option>
+          </select>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Write your message here..." required></textarea>
+
+          <button class="btn" type="submit">Send Message</button>
+        </form>
+      </div>
+
+      <!-- ===== SIDE BOX ===== -->
+      <div class="panel">
+        <h2>Other ways to explore</h2>
+        <p>Not ready to write? Keep exploring!</p>
+        <div class="btn-row" style="margin-top:18px">
+          <a class="btn" href="index.html">Home</a>
+          <a class="btn btn-outline" href="gallery.html">Gallery</a>
+          <a class="btn btn-outline" href="facts.html">Facts</a>
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER: quick links to every planet ===== -->
+  <footer>
+    <ul class="footer-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="sun.html">Sun</a></li>
+      <li><a href="mercury.html">Mercury</a></li><li><a href="venus.html">Venus</a></li><li><a href="earth.html">Earth</a></li><li><a href="mars.html">Mars</a></li><li><a href="jupiter.html">Jupiter</a></li><li><a href="saturn.html">Saturn</a></li><li><a href="uranus.html">Uranus</a></li><li><a href="neptune.html">Neptune</a></li>
+      <li><a href="moon.html">Moon</a></li>
+    </ul>
+    <p>Made with HTML &amp; CSS only. A beginner space project.</p>
+  </footer>
+
+</body>
+</html>
